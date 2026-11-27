@@ -61,5 +61,18 @@
 
         <button type="submit">Update Customer</button>
     </form>
+
+    <br>
+
+    <form
+        method="POST"
+        action="{{ route('customers.destroy', $customer) }}"
+        onsubmit="return confirm('Are you sure you want to delete this customer?');"
+    >
+        @csrf
+        @method('DELETE')
+
+        <button type="submit">Delete Customer</button>
+    </form>
 </body>
 </html>

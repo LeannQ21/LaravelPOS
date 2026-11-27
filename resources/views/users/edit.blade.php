@@ -72,10 +72,24 @@
             accept="image/*"
         >
         <br>
+
         <small>Upload an image no larger than 2 MB.</small>
         <br><br>
 
         <button type="submit">Update User</button>
+    </form>
+
+    <br>
+
+    <form
+        method="POST"
+        action="{{ route('users.destroy', $user) }}"
+        onsubmit="return confirm('Are you sure you want to delete this user?');"
+    >
+        @csrf
+        @method('DELETE')
+
+        <button type="submit">Delete User</button>
     </form>
 </body>
 </html>

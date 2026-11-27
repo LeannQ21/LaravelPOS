@@ -2,22 +2,23 @@
 
 ## IT0049 Web System Technologies
 
-### Technical Formative Assessments 5, 6, and 7
+### Technical Formative Assessments 5, 6, 7, and 8
 
 - **TFA5:** From Zero to Four Pages Again
 - **TFA6:** From Arrays to Eloquent
 - **TFA7:** Making It Editable in Laravel
+- **TFA8:** Locking It Down with Resource Controllers and Authentication
 
 **Created by:** Leann Marie S. Querubin
 
-A Laravel Point of Sale application that evolved from static PHP arrays into a database-backed system with validated forms, edit workflows, and avatar uploads.
+A Laravel Point of Sale application that evolved from static PHP arrays into a database-backed system with validated forms, edit workflows, avatar uploads, resource controllers, and user authentication.
 
 ## Features
 
 - Customer Accounts management
 - User Accounts management
-- Create and edit customer records
-- Create and edit user records
+- Create, edit, and delete customer records
+- Create, edit, and delete user records
 - Form validation
 - Validation error messages
 - Preservation of old form input
@@ -26,12 +27,19 @@ A Laravel Point of Sale application that evolved from static PHP arrays into a d
 - Database migrations and seeders
 - User avatar upload and thumbnail preparation
 - Avatar display with placeholder fallback
-- Navigation between pages
+- Laravel Breeze authentication
+- Login, registration, and logout
+- Protected routes using authentication middleware
+- Resource controllers for customers and users
+- Authenticated dashboard navigation
 
 ## Pages
 
 - `/` - Home page
 - `/about` - About page
+- `/login` - Login page
+- `/register` - Registration page
+- `/dashboard` - Authenticated dashboard
 - `/customers` - Customer Accounts page
 - `/customers/create` - Create Customer form
 - `/users` - User Accounts page
@@ -60,7 +68,7 @@ A Laravel Point of Sale application that evolved from static PHP arrays into a d
 - [x] Replaced static arrays with Eloquent queries
 - [x] Displayed database records in Blade views
 
-### TFA7 Forms Validation and File Upload
+### TFA7 Forms, Validation, and File Upload
 
 - [x] Created a Create Customer form
 - [x] Validated required customer fields
@@ -78,6 +86,19 @@ A Laravel Point of Sale application that evolved from static PHP arrays into a d
 - [x] Added a placeholder when no avatar is uploaded
 - [x] Preserved old form input after validation errors
 
+### TFA8 Resource Controllers and Authentication
+
+- [x] Refactored customer routes using `Route::resource()`
+- [x] Refactored user routes using `Route::resource()`
+- [x] Added conventional resource controller methods
+- [x] Added Laravel Breeze authentication
+- [x] Added login and registration
+- [x] Added logout functionality
+- [x] Protected customer and user routes with authentication middleware
+- [x] Added authenticated dashboard navigation
+- [x] Added delete actions for customers and users
+- [x] Tested authenticated and unauthenticated access
+
 ## Technologies Used
 
 - Laravel 12
@@ -85,14 +106,17 @@ A Laravel Point of Sale application that evolved from static PHP arrays into a d
 - SQLite
 - Blade Templates
 - Eloquent ORM
+- Laravel Breeze
 - Composer
 - Intervention Image
+- Vite
+- Tailwind CSS
 
 ## How to Run
 
 1. Clone or download the project.
 2. Open the project folder in the terminal.
-3. Install dependencies:
+3. Install PHP dependencies:
 
 ```bash
 composer install
